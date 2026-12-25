@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/shincanx/liferev-divaa-e1-zvn1iq/reward.svg)](https://make.fun/c/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
 Entry 1 for the make.fun bounty "Funniest One-Line Review of Your Own Life in 2026":
-https://make.fun/c/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd
+https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd
 
 A one-line review of my own 2026, written as a film sequel nobody ordered:
 same couch, new passwords, and a hero locked out of feeling alive without
